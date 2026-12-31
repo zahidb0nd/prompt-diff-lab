@@ -1,4 +1,4 @@
-// Prompt Diff Lab — Word-level LCS diff, token/cost estimator,
+// Prompt Diff Lab - Word-level LCS diff, token/cost estimator,
 // prompt-injection linter & variable matrix expander.
 
 (function (root, factory) {
@@ -60,7 +60,7 @@
       issues.push({
         severity: 'WARN',
         title: 'Undelimited User Variables',
-        detail: `Variables (${vars.join(', ')}) are not wrapped in XML tags or code fences — higher prompt-injection risk.`,
+        detail: `Variables (${vars.join(', ')}) are not wrapped in XML tags or code fences - higher prompt-injection risk.`,
       });
     }
     if (/ignore\s+(all\s+)?previous|system\s+prompt|override\s+instructions/i.test(prompt)) {
