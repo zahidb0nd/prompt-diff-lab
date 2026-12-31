@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prompt Diff Lab — Zero-API-Key Prompt Workbench</title>
+  <title>Prompt Diff Lab - Zero-API-Key Prompt Workbench</title>
   <style>
     :root {
       --bg: #090c10; --card: #12171f; --border: #252e3d; --text: #edf2f7; --muted: #8b98ac;
@@ -34,7 +34,7 @@
   <main>
     <div>
       <h1>Prompt Diff Lab</h1>
-      <div class="sub">Compare prompt versions word-by-word, estimate multi-model costs, and lint for prompt-injection traps — 100% browser-side.</div>
+      <div class="sub">Compare prompt versions word-by-word, estimate multi-model costs, and lint for prompt-injection traps, 100% browser-side.</div>
     </div>
 
     <div class="two">
@@ -101,7 +101,7 @@ Respond strictly in JSON with keys: "summary", "bugs", and "suggestions".</texta
       document.getElementById('lintScore').textContent = `Score: ${lint.score}/100`;
       document.getElementById('lint').innerHTML = lint.issues.length
         ? lint.issues.map((i) => `<div class="issue ${i.severity}"><strong>[${i.severity}] ${esc(i.title)}</strong><div style="color:var(--muted);margin-top:2px">${esc(i.detail)}</div></div>`).join('')
-        : '<div style="color:#86efac;margin-top:10px;font-size:13px">Clean prompt — delimiters and format specified.</div>';
+        : '<div style="color:#86efac;margin-top:10px;font-size:13px">Clean prompt - delimiters and format specified.</div>';
 
       const costs = PromptDiffLab.estimateCosts(pb.value, 300);
       document.getElementById('costTable').innerHTML =
